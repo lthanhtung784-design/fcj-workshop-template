@@ -1,9 +1,9 @@
 ---
 title: "Sự kiện 4"
-date: 2024-01-01
-weight: 3
+date: 2026-11-29
+weight: 4
 chapter: false
-pre: " <b> 4.3. </b> "
+pre: " <b> 4.4. </b> "
 ---
 
 # Báo cáo tổng hợp: “Fireside Chat with Dr. Werner”
