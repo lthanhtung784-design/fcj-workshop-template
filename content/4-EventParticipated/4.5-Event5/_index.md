@@ -9,7 +9,7 @@ pre: " <b> 4.5. </b> "
 # Summary Report: “First Cloud AI Journey: Weekly Meet Up 14/11”
 
 - **Event Name:** First Cloud AI Journey: Weekly Meet Up 14/11
-- **Date & Time:** November 14, 2026
+- **Date & Time:** 09:00-12:00, November 14, 2026
 - **Location:** AWS Vietnam Office, Ho Chi Minh City, Vietnam
 - **Organizers:** AWS First Cloud Journey (FCJ) & AWS Study Group
 - **Role:** Attendee
