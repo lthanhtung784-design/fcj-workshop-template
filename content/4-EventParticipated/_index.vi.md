@@ -50,3 +50,15 @@ Trong kỳ thực tập, mình đã tham gia bốn sự kiện. Mỗi sự kiệ
 &emsp;**Địa điểm:** Tầng 26 Bitexco Financial Tower, 2 Đ. Hải Triều, Sài Gòn, Hồ Chí Minh 700000, Việt Nam   
 
 &emsp;**Vai trò:** Người tham dự
+
+
+---
+
+### [Event 5](4.5-Event5/)  
+&emsp;**Tên sự kiện:** First Cloud AI Journey: Weekly Meet Up 14/11  
+
+&emsp;**Ngày & Giờ:** 09:00-12:00, ngày 14/11/2026  
+
+&emsp;**Địa điểm:** Tầng 26 Bitexco Financial Tower, 2 Đ. Hải Triều, Sài Gòn, Hồ Chí Minh 700000, Việt Nam  
+
+&emsp;**Vai trò:** Người tham dự
