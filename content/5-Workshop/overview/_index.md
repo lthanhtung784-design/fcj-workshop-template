@@ -21,5 +21,11 @@ An employee forwards a suspicious email while a colleague submits a screenshot o
 5. A high/critical report without a valid action goes to `NEEDS_REVIEW` with an SNS notice. A lower-risk report without a proposal ends at `NO_ACTION`. With a valid proposal, PrepareApproval persists the token and `PENDING_APPROVAL` **before** notifying SecOps. The Standard workflow holds the wait. The Lambda invocation returns.
 6. An admin reads the proposal and submits a decision. Admin API checks state and role, then calls `SendTaskSuccess` with the decision. Rejection ends at `REJECTED`. Expiry follows the timeout path to `ESCALATED_TIMEOUT`. An approval in the observed `DRY_RUN` mode records the simulated result and audit trail. Any blocklist entry is internal. External mail/firewall enforcement is outside this deployment.
 
-**Two boundaries to point out.** PhishGuardEdge protects traffic through CloudFront. The signed upload goes directly to S3. Lambda uses AWS-managed networking in this SAM template. The region and the service groups indicate placement and responsibility. QR extraction reads a URL locally, strips query and fragment for display, and supplies an indicator to Triage. The approval callback belongs to the Step Functions task that invokes PrepareApproval.
+### Component boundaries
+
+ PhishGuardEdge protects traffic through CloudFront. The signed upload goes directly to S3. Lambda uses AWS-managed networking in this SAM template. The region and the service groups indicate placement and responsibility. QR extraction reads a URL locally, strips query and fragment for display, and supplies an indicator to Triage. `PrepareAndWaitApproval` uses `lambda:invoke.waitForTaskToken`: PrepareApproval saves the token, publishes to SNS and returns, while the Task waits up to 48 hours. The Wait for approval box is not a separate Wait state. In `DRY_RUN`, an `APPROVED_DRY_RUN` entry is not treated as a confirmed IOC when scoring later reports.
+
+### Score, assessment and workflow
+
+`risk_score` counts rule points. At 50 or above, `assessment` is `SUSPICIOUS`. Below that threshold the policy records `UNKNOWN`, with reason `UNVERIFIED_URL` or `INSUFFICIENT_SIGNALS`, and routes to `NO_ACTION`. Historical scores without an assessment display `UNKNOWN / LEGACY`. Poor input quality goes to `NEEDS_MORE_INFO` before scoring. [Compare three cases](../verify/demo/#aws-results).
 
