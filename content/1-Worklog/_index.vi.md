@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Worklog này ghi lại quá trình học và thực hành trong **10 tuần** tại chương trình First Cloud AI Journey (FCAJ), từ **14/09/2026** đến **20/11/2026**.
+Worklog này ghi lại quá trình học và thực hành trong **11 tuần** tại chương trình First Cloud AI Journey (FCAJ), từ **14/09/2026** đến **27/11/2026**.
 
 Mỗi tuần mình theo các module của FCAJ và tài liệu AWS, thực hành trên AWS Console và CLI rồi ghi lại đầu việc từng ngày, ngày bắt đầu/hoàn thành, tài liệu tham khảo và kết quả đạt được. Nội dung đi từ làm quen FCAJ, các nhóm dịch vụ AWS cơ bản và lập nhóm sang IAM, VPC, EC2, S3, RDS, giám sát và bảo mật, sao lưu và phục hồi sau thảm họa, Lambda, CloudFormation/CDK, container và CI/CD, rồi tối ưu chi phí.
 

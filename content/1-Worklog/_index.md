@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog covers my 10 weeks in the First Cloud AI Journey (FCAJ) program from **14/09/2026** to **20/11/2026**.
+This worklog covers my 11 weeks in the First Cloud AI Journey (FCAJ) program from **14/09/2026** to **27/11/2026**.
 
 Each week, I followed the FCAJ modules and AWS documentation, practiced on my AWS account and CLI, and recorded the daily tasks, dates, references, and key takeaways. Across the 10 weeks, the worklog moves from onboarding, basic AWS services, and team setup to IAM, VPC, EC2, S3, RDS, monitoring and security services, backup and disaster recovery, Lambda, CloudFormation/CDK, containers and CI/CD, and cost management.
 
