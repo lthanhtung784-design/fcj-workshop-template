@@ -1,5 +1,15 @@
 {{- $dest := .Destination -}}
 {{- if hasPrefix $dest "/" -}}
   {{- $dest = relURL (strings.TrimPrefix "/" $dest) -}}
+{{- else if not (or (hasPrefix $dest "http") (hasPrefix $dest "mailto:") (hasPrefix $dest "#")) -}}
+  {{- $parts := split $dest "#" -}}
+  {{- $path := index $parts 0 -}}
+  {{- if hasSuffix $path "/" -}}
+    {{- $path = lower $path -}}
+    {{- $dest = $path -}}
+    {{- if gt (len $parts) 1 -}}
+      {{- $dest = printf "%s#%s" $path (index $parts 1) -}}
+    {{- end -}}
+  {{- end -}}
 {{- end -}}
 <a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
